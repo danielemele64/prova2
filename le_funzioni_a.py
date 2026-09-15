@@ -46,5 +46,9 @@ def somma(a,b):
  
 if __name__ == '__main__': 
 	print(1,2) 
+
  
+ Questa aggiunta permette di eseguire la funzione somma solo quando lo script viene eseguito direttamente.
+ 
+ (modifica per testare git)
  '''
